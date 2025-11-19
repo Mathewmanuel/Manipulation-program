@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Simple Theme Switcher</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 20px;
+    background: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    transition: 0.3s;
+  }
+
+  button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  #themeName {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+
+<h1>Theme Switcher Web Page</h1>
+<p>This is a simple web page demonstrating JavaScript DOM manipulation.</p>
+
+<button id="btn">Change Theme</button>
+
+<p id="themeName">Light Mode</p>
+
+<script>
+  let dark = false;
+
+  document.getElementById("btn").onclick = function () {
+    dark = !dark;
+
+    if (dark) {
+      document.body.style.background = "black";
+      document.body.style.color = "white";
+      document.body.style.fontFamily = "Courier New, monospace";
+      document.getElementById("themeName").textContent = "Dark Mode";
+    } else {
+      document.body.style.background = "white";
+      document.body.style.color = "black";
+      document.body.style.fontFamily = "Arial, sans-serif";
+      document.getElementById("themeName").textContent = "Light Mode";
+    }
+  };
+</script>
+
+</body>
+</html>
